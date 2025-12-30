@@ -1,0 +1,7 @@
+{
+  "name": "Junior High Physics Master",
+  "description": "A comprehensive interactive platform for junior high physics formulas and concepts, featuring AI-powered tutoring and practice problem generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
